@@ -1,5 +1,6 @@
 CS-255 Portfolio – DriverPass System Analysis and Design
-Project Summary
+
+
 The DriverPass project focused on designing a cloud-hosted, web-based system for a driving instruction business. The client, DriverPass, wanted to help customers prepare for DMV driving tests through online classes, practice exams, and on-the-road driving instruction. The proposed system supports customer registration, training package selection, lesson reservations, online test progress, employee account administration, reporting, and DMV update notifications.
 
 The system also needed to support the different responsibilities of customers, the secretary, the owner, and the IT officer. For example, customers can select packages and request lessons, while the secretary can manage customer records and appointments for people who call or visit the office. The owner needs access to business information and reports, and the IT officer needs account-management capabilities.
